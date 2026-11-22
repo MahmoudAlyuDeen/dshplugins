@@ -1,0 +1,36 @@
+.gitattributes
+  h_b3634fe27909ce 1
+plugins/acp/cordis.patch.yml
+  h_b3634fe27909ce 1-65
+plugins/acp/package.json
+  h_b3634fe27909ce 1-17
+plugins/acp/pnpm-lock.yaml
+  h_b3634fe27909ce 1-2359
+plugins/acp/pnpm-workspace.yaml
+  h_b3634fe27909ce 1-8
+plugins/desktop/cordis.patch.yml
+  h_b3634fe27909ce 1-107
+plugins/desktop/package.json
+  h_b3634fe27909ce 1-29
+plugins/desktop/pnpm-lock.yaml
+  h_b3634fe27909ce 1-493
+plugins/desktop/pnpm-workspace.yaml
+  h_b3634fe27909ce 1-7
+plugins/web/cordis.patch.yml
+  h_b3634fe27909ce 1-29
+plugins/web/package.json
+  h_b3634fe27909ce 1-13
+plugins/web/pnpm-workspace.yaml
+  h_b3634fe27909ce 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ee7d6847d1d592c5b06ce040327c8e1185bea5bb",
+  "prompts": {},
+  "humans": {
+    "h_b3634fe27909ce": {
+      "author": "AlyuDeen <mahmoud.alyudeen@hungerstation.com>"
+    }
+  }
+}
