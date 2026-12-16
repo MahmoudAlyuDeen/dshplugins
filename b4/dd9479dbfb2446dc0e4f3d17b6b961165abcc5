@@ -1,0 +1,68 @@
+compaction-effort-sync/README.md
+  h_b3634fe27909ce 1-50
+compaction-effort-sync/cordis.patch.yml
+  h_b3634fe27909ce 1-4
+compaction-effort-sync/icon.svg
+  h_b3634fe27909ce 1-5
+compaction-effort-sync/index.js
+  h_b3634fe27909ce 1-42
+compaction-effort-sync/locale/en.json
+  h_b3634fe27909ce 1-6
+compaction-effort-sync/package.json
+  h_b3634fe27909ce 1-13
+diwan-llm-proxy/README.md
+  h_b3634fe27909ce 1-86
+diwan-llm-proxy/cordis.patch.yml
+  h_b3634fe27909ce 1-26
+diwan-llm-proxy/icon.svg
+  h_b3634fe27909ce 1
+diwan-llm-proxy/index.js
+  h_b3634fe27909ce 1-58
+diwan-llm-proxy/locale/en.json
+  h_b3634fe27909ce 1-6
+diwan-llm-proxy/mtls-llm/cert.pem
+  h_b3634fe27909ce 1-19
+diwan-llm-proxy/mtls-llm/key.pem
+  h_b3634fe27909ce 1-31
+diwan-llm-proxy/package.json
+  h_b3634fe27909ce 1-13
+idea-links/README.md
+  h_b3634fe27909ce 1-25
+idea-links/client.js
+  h_b3634fe27909ce 1-46
+idea-links/cordis.patch.yml
+  h_b3634fe27909ce 1-4
+idea-links/icon.svg
+  h_b3634fe27909ce 1-5
+idea-links/index.js
+  h_b3634fe27909ce 1-53
+idea-links/locale/en.json
+  h_b3634fe27909ce 1-6
+idea-links/package.json
+  h_b3634fe27909ce 1-20
+propose-intellij-diff/README.md
+  h_b3634fe27909ce 1-60
+propose-intellij-diff/client.js
+  h_b3634fe27909ce 1-194
+propose-intellij-diff/cordis.patch.yml
+  h_b3634fe27909ce 1-4
+propose-intellij-diff/icon.svg
+  h_b3634fe27909ce 1-5
+propose-intellij-diff/index.js
+  h_b3634fe27909ce 1-255
+propose-intellij-diff/locale/en.json
+  h_b3634fe27909ce 1-6
+propose-intellij-diff/package.json
+  h_b3634fe27909ce 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b4dd9479dbfb2446dc0e4f3d17b6b961165abcc5",
+  "prompts": {},
+  "humans": {
+    "h_b3634fe27909ce": {
+      "author": "AlyuDeen <mahmoud.alyudeen@hungerstation.com>"
+    }
+  }
+}
