@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Idea links",
+    "description": "Local-file mentions render as idea.local links; a click opens the file in the IDE with no browser window, tab, or dialog."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Compaction effort sync",
+    "description": "Backfills the session's reasoning effort onto compaction calls so provider prefix caches stay warm."
+  }
+}

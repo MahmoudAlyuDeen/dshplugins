@@ -1,0 +1,4 @@
+- insert:
+    - id: idea-links
+      name: '@local/idea-links'
+      config: {}

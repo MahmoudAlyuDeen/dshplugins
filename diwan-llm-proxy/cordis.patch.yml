@@ -1,0 +1,26 @@
+# Self-contained: this bundle carries its own mTLS proxy AND the diwanllm
+# provider route. The provider declares no key field at all — the local proxy
+# authenticates with the client certificate, so the profile stays reference-free.
+- insert:
+    - id: diwan-llm-proxy
+      name: '@local/diwan-llm-proxy'
+      config:
+        port: 18443
+        targetHost: llm.diwan.opik.net
+        targetPort: 443
+- id: llm-pi-ai
+  name: '@deepseek-ai/dsh-llm-pi-ai'
+  config:
+    providers:
+      diwanllm:
+        api: openai-responses
+        baseURL: http://127.0.0.1:18443/v1
+        models:
+          - id: unsloth/Qwen3.8-27B-GGUF
+            name: unsloth/Qwen3.8-27B-GGUF
+            contextWindow: 262144
+            reasoningEfforts:
+              off: null
+              low: low
+              medium: medium
+              high: xhigh

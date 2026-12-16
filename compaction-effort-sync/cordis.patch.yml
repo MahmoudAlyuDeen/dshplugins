@@ -1,0 +1,4 @@
+- insert:
+    - id: compaction-effort-sync
+      name: '@local/compaction-effort-sync'
+      config: {}

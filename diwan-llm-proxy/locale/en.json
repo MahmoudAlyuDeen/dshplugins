@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Diwan LLM mTLS proxy",
+    "description": "Serves the DiwanLLM provider over a local port, presenting the device client certificate to llm.diwan.opik.net."
+  }
+}
