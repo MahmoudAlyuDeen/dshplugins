@@ -15,10 +15,11 @@ export const inject = ["systemPrompt", "webServer"];
 const ROUTE = "/idea-links";
 
 const GUIDE_TEXT = [
-  "Render every mention of a local file as an idea-links link with the file name as its text:",
+  "Render every mention of a local file — by path, by file name, or by any symbol, variable, or function declared in a workspace file — as an idea-links link with the file name as its text:",
   "  [name](https://idea.local/open?file=<absolute file path>[&line=<n>])",
-  "Use &line=<n> only when the exact line is known; such links reveal that line in the editor.",
-  "Never fall back to the default way of outputting file references — plain paths, backticks, code spans, custom schemes (idea://, file://), http/https URLs, and bare or relative paths are all invalid; every mention of a local file is an idea-links link. Web links (http/https) are unaffected.",
+  "Use &line=<n> only when the exact line is known; such links reveal that line in the editor. If the link carries &line=<n>, the visible text must show the same line number (e.g. [name.kt:12](https://idea.local/open?file=<absolute file path>&line=12)).",
+  "For mentions of a symbol, variable, or function, point &line=<n> at its declaration and show that line in the visible text the same way.",
+  "NEVER fall back to a non-link mention, under any circumstance: plain paths, backticks, code spans, bold or italic names, custom schemes (idea://, file://), http/https URLs, bare or relative paths, and prose names that resolve to a workspace declaration are all invalid; naming a class, function, or variable without a link is invalid even if it reads as prose rather than a path; repeats and table cells count as mentions too. Every mention of a local file or of its symbols is an idea-links link. Web links (http/https) are unaffected.",
   "Percent-encode spaces in the path; link only absolute paths to files that exist.",
 ].join("\n");
 
