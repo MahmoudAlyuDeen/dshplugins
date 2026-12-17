@@ -1,0 +1,22 @@
+android-studio-mcp/cordis.patch.yml
+  h_b3634fe27909ce 1-20
+android-studio-mcp/icon.svg
+  h_b3634fe27909ce 1-9
+android-studio-mcp/index.js
+  h_b3634fe27909ce 1-35
+android-studio-mcp/locale/en.json
+  h_b3634fe27909ce 1-6
+android-studio-mcp/package.json
+  h_b3634fe27909ce 1-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b4f3b824f3bc19d02784531ac9b129c7a0c7f728",
+  "prompts": {},
+  "humans": {
+    "h_b3634fe27909ce": {
+      "author": "AlyuDeen <mahmoud.alyudeen@hungerstation.com>"
+    }
+  }
+}
