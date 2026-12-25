@@ -1,0 +1,16 @@
+intellij-mcp/index.js
+  h_b3634fe27909ce 230-231
+intellij-mcp/package.json
+  h_b3634fe27909ce 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a404d8a0a9b775ba28676aff25ce5af6707a1884",
+  "prompts": {},
+  "humans": {
+    "h_b3634fe27909ce": {
+      "author": "AlyuDeen <mahmoud.alyudeen@hungerstation.com>"
+    }
+  }
+}
