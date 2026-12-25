@@ -1,4 +1,0 @@
-- insert:
-    - id: propose-intellij-diff
-      name: '@local/propose-intellij-diff'
-      config: {}

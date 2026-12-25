@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Propose IntelliJ Diff",
-    "description": "The only landing path for project files in IntelliJ-based IDEs: propose via the native diff window, with git-free applied-edits reporting and automatic staging cleanup. Works under read-only sessions with no escalation prompts."
-  }
-}

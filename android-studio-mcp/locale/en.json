@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Android Studio MCP",
-    "description": "Connects the agent's Android Studio tools (mcp__android_studio__*) through the IDE's native streamable-http endpoint (127.0.0.1:64342/stream). Requires Android Studio to be running; reconnects on its own backoff when it isn't."
-  }
-}

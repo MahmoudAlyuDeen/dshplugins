@@ -1,18 +1,19 @@
 - insert:
-    - id: android-studio-mcp
+    - id: intellij-mcp
       name: '@deepseek-ai/dsh-mcp-client'
       config:
-        serverName: android_studio
+        serverName: intellij
         transport: streamable-http
         # Android Studio's MCP server speaks streamable-http natively
         # (POST /stream — verified). No SSE bridge, no supergateway.
         url: http://127.0.0.1:64342/stream
-        toolCallTimeoutMs: 60000
+        # 15 minutes: IDE-side Gradle/run-config calls e.g. compiling the app
+        toolCallTimeoutMs: 900000
         # Stay alive when the IDE isn't up yet; the supervisor retries on
         # its own backoff and the tools appear once Android Studio runs.
         failOnStartupError: false
         reconnect:
           enabled: true
-    - id: android-studio-mcp-guide
-      name: '@local/android-studio-mcp'
+    - id: intellij-mcp-guide
+      name: 'intellij-mcp'
       config: {}

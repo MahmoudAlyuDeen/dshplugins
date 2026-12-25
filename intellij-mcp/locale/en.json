@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "IntelliJ MCP",
+    "description": "Connects the agent's IDE tools through the IDE's native streamable-http MCP endpoint, provides propose_intellij_diff (the only landing path for file changes), and denies the IDE's write tools in read-only sessions."
+  }
+}
