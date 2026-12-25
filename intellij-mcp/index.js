@@ -227,7 +227,8 @@ function stagingName(gate) {
   // Rename/move stage copies name the destination so the diff window says what is happening.
   // The old file is already the other side of the comparison, so it is not repeated here.
   if (gate.op === OP.RENAME) return "RENAME to " + path.basename(gate.newPath);
-  if (gate.op === OP.MOVE) return "MOVE to " + path.basename(path.dirname(gate.newPath));
+  // Full destination path, segments joined with "›".
+  if (gate.op === OP.MOVE) return "MOVE to " + String(gate.newPath).split("/").join(" › ");
   return (OP_PREFIX[gate.op] || "PROPOSING") + " " + path.basename(gate.path);
 }
 
